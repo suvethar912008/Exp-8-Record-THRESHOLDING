@@ -1,4 +1,5 @@
 # Exp-8-Record-THRESHOLDING
+
 # Aim
 To segment an image using Global Thresholding, Adaptive Thresholding, and Otsu's Thresholding techniques using Python and OpenCV.
 
